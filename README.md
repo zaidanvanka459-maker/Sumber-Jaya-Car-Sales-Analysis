@@ -14,23 +14,16 @@ An end-to-end business intelligence and relational data modeling project built i
 * **KPI Extraction & Sensitivity Modeling:** Engineered custom Power Pivot measures (`Total Profit`, `Total Car Sold`) queried directly via `CUBEVALUE` functions, alongside One-Variable Data Tables and Goal Seek models to evaluate break-even unit volumes and pricing sensitivity.
 * **Executive Interactive Dashboard:** Combined 4 chart types (Bar, Line, Doughnut, and Combination charts) linked to **Brand** and **Payment Method** slicers, revealing top-performing brands (Mercedes, Tesla, Nissan) and balanced payment adoption across Installment (33.95%), Cash (33.54%), and Credit (32.51%).
 
-## Repository Structure
-```text
-├── Sumber_Jaya_Car_Sales_Analysis.xlsx   # Complete Excel workbook (Data Model, What-If, Charts & Dashboard)
-├── screenshots/                          # Screenshots of Data Model, formulas, charts, and final dashboard
-└── README.md
-```
-
 ## Screenshots
 ### Interactive Executive Dashboard
 ![Interactive Dashboard](10_interactive_sales_dashboard.png)
 
 ### Power Pivot Relational Data Model
-![Power Pivot Data Model](screenshots/05_power_pivot_data_model.png)
+![Power Pivot Data Model](05_power_pivot_data_model.png)
 
 ### Brand Performance & Payment Distribution
-![Units vs Profit Combo Chart](screenshots/09_units_vs_profit_combo_chart.png)
-![Payment Method Breakdown](screenshots/08_payment_method_doughnut_chart.png)
+![Units vs Profit Combo Chart](09_units_vs_profit_combo_chart.png)
+![Payment Method Breakdown](08_payment_method_doughnut_chart.png)
 
 ## How to Explore
 1. Download `Sumber_Jaya_Car_Sales_Analysis.xlsx` (6.9 MB).
