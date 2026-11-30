@@ -23,7 +23,7 @@ An end-to-end business intelligence and relational data modeling project built i
 
 ## Screenshots
 ### Interactive Executive Dashboard
-![Interactive Dashboard](screenshots/10_interactive_sales_dashboard.png)
+![Interactive Dashboard](10_interactive_sales_dashboard.png)
 
 ### Power Pivot Relational Data Model
 ![Power Pivot Data Model](screenshots/05_power_pivot_data_model.png)
